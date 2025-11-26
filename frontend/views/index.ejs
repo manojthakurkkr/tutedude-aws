@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Registration Form</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(120deg, #89f7fe, #66a6ff);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+      }
+
+      .container {
+        background-color: #fff;
+        padding: 30px 40px;
+        border-radius: 10px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        width: 350px;
+      }
+
+      h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #333;
+      }
+
+      label {
+        font-size: 14px;
+        font-weight: bold;
+        display: block;
+        margin-bottom: 5px;
+        color: #555;
+      }
+
+      input[type="text"],
+      input[type="email"],
+      input[type="password"] {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        transition: border-color 0.3s ease;
+      }
+
+      input:focus {
+        border-color: #66a6ff;
+        outline: none;
+      }
+
+      button {
+        width: 100%;
+        background-color: #66a6ff;
+        color: white;
+        padding: 10px;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+      }
+
+      button:hover {
+        background-color: #558de8;
+      }
+
+      .footer-text {
+        text-align: center;
+        margin-top: 15px;
+        font-size: 14px;
+      }
+
+      .footer-text a {
+        color: #66a6ff;
+        text-decoration: none;
+      }
+
+      .footer-text a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2>To Do</h2>
+      <form action="<%= apiUrl %>" method="Post">
+        <label for="itemId">Item ID</label>
+        <input
+          type="text"
+          id="itemId"
+          name="itemId"
+          placeholder="Enter Item ID"
+          required
+        />
+        <label for="itemUUID">Item UUID</label>
+        <input
+          type="text"
+          id="itemUUID"
+          name="itemUUID"
+          placeholder="Enter Item UUID"
+          required
+        />
+        <label for="itemHash">Item Hash</label>
+        <input
+          type="text"
+          id="itemHash"
+          name="itemHash"
+          placeholder="Enter Item itemHash"
+          required
+        />
+        <label for="itemName">Item Name</label>
+        <input
+          type="text"
+          id="itemName"
+          name="itemName"
+          placeholder="Enter Item name"
+          required
+        />
+        <label for="itemDescription">Item Description</label>
+        <input
+          type="text"
+          id="itemDescription"
+          name="itemDescription"
+          placeholder="Enter your description"
+          required
+        />
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </body>
+</html>
+<!DOCTYPE html>
